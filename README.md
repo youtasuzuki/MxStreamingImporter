@@ -10,6 +10,8 @@ Please explore the sample implementation included in the StreamingImporter modul
 This module achieves simple column mapping without the need for additional structures by utilizing a single object of the target entity and setting the values of its String-type attributes to match the header names from the data file (e.g., XLSX).  
 Consequently, no extra work is required when changing attribute names in the target entity. There is no need to configure mappings on a dedicated screen, nor is there a need to manage such configurations during release deployments.  
 While support for converting data to types other than String has been omitted, standard import implementations typically route data through a "work" entity composed of String fields; thus, type conversion was excluded to maintain simplicity, prioritizing these common use cases.  
+  
+Column mapping is controlled through a simple implementation rather than by storing configuration data in files or a database, which simplifies configuration management and streamlines the release process. This approach is fundamentally different from methods that rely on "Model Reflection" to manage mapping information separately from the Microflow.  
 
 ### Three column mapping modes
 - by explicit designation  
